@@ -162,8 +162,8 @@ These charts highlighted meaningful differences in alcohol, volatile acidity, an
 
 ## 🛠️ Technologies Used
 - Python  
+- NumPy
 - Pandas  
-- NumPy  
 - Matplotlib  
 - Seaborn  
 - Plotly  
